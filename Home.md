@@ -1,0 +1,1 @@
+In this wiki goes more documentation stuff that cannot be put in the [README](https://github.com/joelemiliano/HUDson/blob/main/README.md) for not making it _very_ long
